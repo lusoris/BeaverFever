@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeaverFever · Settlement engineering for Timberborn</title>
+<meta name="description" content="Explore a Timberborn settlement planning example. See how transfers affect two districts and follow the roadmap for read-only save comparisons.">
+<link rel="icon" href="art/icon-32.png">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="art/logo-dark.svg" alt="" width="44" height="44">Beaver<span>Fever</span></a>
+<nav aria-label="Main"><a href="#roadmap">Roadmap</a><a href="https://github.com/lusoris/BeaverFever">GitHub</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">Settlement engineering for Timberborn</p>
+<h1>Your wood.<br>Your beaver.<br><em>Your business.</em></h1>
+<p>Where did the logs go? Compare two districts before you decide to plant another forest.</p>
+<a class="button" href="#example">Try the example ↓</a></div>
+<img src="art/logo-dark.svg" alt="" width="400" height="400">
+</section>
+<section id="example">
+<p class="label">Field note 01 / Synthetic example</p>
+<h2>Did the settlement lose wood?</h2>
+<p>Upstream starts with 80 logs. Downstream has 20. Move logs between stores and watch what changes.</p>
+<div class="bench">
+<div class="pair">
+<div><h3>Upstream</h3><strong id="up">50</strong> logs</div>
+<div><h3>Downstream</h3><strong id="down">50</strong> logs</div>
+</div>
+<div class="track" aria-hidden="true"><div id="fill"></div></div>
+<label for="move">Transfer <b id="quantity">30</b> logs downstream</label>
+<input type="range" min="0" max="80" value="30" id="move">
+<p id="result" aria-live="polite">50 + 50 = 100 logs in storage</p>
+</div>
+<p>A local drop can look like consumption. Both stores together tell a different story. With real saves, we’d need more evidence to say who moved what.</p>
+</section>
+<section id="roadmap">
+<p class="label">Project status / Planning</p>
+<h2>From two saves to one decision</h2>
+<p>BeaverFever is a proposed self-hosted, read-only companion. The example runs here with invented numbers. There’s no importer or download yet.</p>
+<div id="phases"></div>
+<p><a href="https://github.com/lusoris/BeaverFever/milestones">Milestones on GitHub</a> · <a href="https://github.com/lusoris/BeaverFever/blob/main/DESIGN.md">Technical design</a></p>
+</section>
+</main>
+<footer><span>Unofficial project. Independent of Mechanistry.</span><a href="art/BeaverFever_Motto_Reel_Compact.gif">Watch the motto reel</a></footer>
+</body></html>

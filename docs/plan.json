@@ -1,0 +1,326 @@
+{
+  "W01": {
+    "title": "Pin the shared build and development tools",
+    "check": "Record each provider, reviewed version, license and fallback. Prove a clean checkout can run the gates.",
+    "needs": [],
+    "phase": "foundation",
+    "issue": 1,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W02": {
+    "title": "Document what a save can tell us",
+    "check": "Check a versioned sample against the game. Identify fields we can verify and distinguish absent data from unsupported data.",
+    "needs": [],
+    "phase": "foundation",
+    "issue": 2,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W03": {
+    "title": "Compare existing settlement tools",
+    "check": "Reproduce one investigation in existing tools and document what a new comparison would add. Reuse an existing solution where it fits.",
+    "needs": [],
+    "phase": "foundation",
+    "issue": 3,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W04": {
+    "title": "Define quantities, units and identity",
+    "check": "Specify stable identifiers, intervals and conversion rules. Show that missing quantities cannot become zero.",
+    "needs": [
+      "W02"
+    ],
+    "phase": "foundation",
+    "issue": 4,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W05": {
+    "title": "Build independent reference cases",
+    "check": "Derive expected results separately from the implementation. Cover ordinary cases, invalid input and boundaries.",
+    "needs": [
+      "W04"
+    ],
+    "phase": "foundation",
+    "issue": 5,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W06": {
+    "title": "Read saves and resolve definitions safely",
+    "check": "Limit input size and work. Report conflicting definitions deterministically and leave the original save untouched.",
+    "needs": [
+      "W01",
+      "W04"
+    ],
+    "phase": "foundation",
+    "issue": 6,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W07": {
+    "title": "Preserve snapshots and their history",
+    "check": "Restore an immutable baseline from storage and show that a changed definition invalidates dependent results.",
+    "needs": [
+      "W01",
+      "W04"
+    ],
+    "phase": "foundation",
+    "issue": 7,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W08": {
+    "title": "Connect the browser and the local service",
+    "check": "Generate the typed API, serve the interface from the same origin and smoke-test the native build.",
+    "needs": [
+      "W01",
+      "W04"
+    ],
+    "phase": "foundation",
+    "issue": 8,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W09": {
+    "title": "Map the visual identity to shared tokens",
+    "check": "Check the supplied vector marks, typography and contrast in both themes. Keep motion optional.",
+    "needs": [
+      "W01"
+    ],
+    "phase": "foundation",
+    "issue": 9,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W10": {
+    "title": "Inspect a settlement and its coverage",
+    "check": "Follow an import to a keyboard-accessible inspection of stocks and entities. Identify exactly what could not be read.",
+    "needs": [
+      "W06",
+      "W07",
+      "W08",
+      "W09"
+    ],
+    "phase": "foundation",
+    "issue": 10,
+    "phaseTitle": "01  Inspect a saved settlement"
+  },
+  "W11": {
+    "title": "Account for stocks and production limits",
+    "check": "Check conservation, compatible output rates and joint resource constraints against independently calculated cases.",
+    "needs": [
+      "W05",
+      "W06",
+      "W07"
+    ],
+    "phase": "engineering",
+    "issue": 12,
+    "phaseTitle": "02  Explain a constraint"
+  },
+  "W12": {
+    "title": "Trace supply routes and dependencies",
+    "check": "Verify reachability, costs and cycles. Explain which inputs determined a result and invalidate stale routes.",
+    "needs": [
+      "W05",
+      "W06",
+      "W07"
+    ],
+    "phase": "engineering",
+    "issue": 13,
+    "phaseTitle": "02  Explain a constraint"
+  },
+  "W13": {
+    "title": "Try an intervention on a copy",
+    "check": "Preserve the baseline, detect conflicts and distinguish feasible, infeasible and unknown outcomes.",
+    "needs": [
+      "W05",
+      "W06",
+      "W07"
+    ],
+    "phase": "engineering",
+    "issue": 14,
+    "phaseTitle": "02  Explain a constraint"
+  },
+  "W14": {
+    "title": "Trace each finding to its evidence",
+    "check": "Connect a finding to its source, units and assumptions. Make all details keyboard accessible.",
+    "needs": [
+      "W10",
+      "W11",
+      "W12"
+    ],
+    "phase": "engineering",
+    "issue": 15,
+    "phaseTitle": "02  Explain a constraint"
+  },
+  "W15": {
+    "title": "Compare alternatives against doing nothing",
+    "check": "Evaluate interacting changes together under a bounded budget. Report whether the result is optimal, partial or unknown.",
+    "needs": [
+      "W11",
+      "W12",
+      "W13"
+    ],
+    "phase": "planning",
+    "issue": 17,
+    "phaseTitle": "03  Compare interventions"
+  },
+  "W16": {
+    "title": "Complete a planning session",
+    "check": "From a saved settlement, investigate a constraint and compare a feasible change with doing nothing. Show unresolved assumptions.",
+    "needs": [
+      "W14",
+      "W15",
+      "W08"
+    ],
+    "phase": "planning",
+    "issue": 18,
+    "phaseTitle": "03  Compare interventions"
+  },
+  "W17": {
+    "title": "Check isolation, cancellation and recovery",
+    "check": "Exercise limits, cancellation and restore. Verify a failed calculation cannot replace a valid result.",
+    "needs": [
+      "W06",
+      "W07",
+      "W08",
+      "W15"
+    ],
+    "phase": "release",
+    "issue": 20,
+    "phaseTitle": "04  Verify the first release"
+  },
+  "W18": {
+    "title": "Review the name and asset permissions",
+    "check": "Document the name search, attribution and rights for each asset before shipping a release.",
+    "needs": [
+      "W09"
+    ],
+    "phase": "release",
+    "issue": 21,
+    "phaseTitle": "04  Verify the first release"
+  },
+  "W19": {
+    "title": "Verify a signed core release",
+    "check": "Exercise native and container installs, upgrades and recovery. Verify documentation, accessibility, licensing, signatures and provenance.",
+    "needs": [
+      "W03",
+      "W16",
+      "W17",
+      "W18"
+    ],
+    "phase": "release",
+    "issue": 22,
+    "phaseTitle": "04  Verify the first release"
+  },
+  "W20": {
+    "title": "Compare settlement history",
+    "check": "Align comparable snapshots and explain gaps. Withhold statistics the available evidence cannot support.",
+    "needs": [
+      "W10",
+      "W11"
+    ],
+    "phase": "extension",
+    "issue": 24,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W21": {
+    "title": "Benchmark map renderers",
+    "check": "Use the same scenes and devices for picking, multilevel visibility, memory and accessibility comparisons.",
+    "needs": [
+      "W08",
+      "W09"
+    ],
+    "phase": "extension",
+    "issue": 25,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W22": {
+    "title": "Inspect placement and access",
+    "check": "Check occupied cells, geometry and reachable entrances against reference maps.",
+    "needs": [
+      "W12",
+      "W13",
+      "W21"
+    ],
+    "phase": "extension",
+    "issue": 26,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W23": {
+    "title": "Evaluate hauling routes and facility locations",
+    "check": "State travel assumptions, allocate shared capacity and compare feasible sites.",
+    "needs": [
+      "W11",
+      "W12",
+      "W15",
+      "W22"
+    ],
+    "phase": "extension",
+    "issue": 27,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W24": {
+    "title": "Forecast seasonal balances and population",
+    "check": "Use explicit time units. Check cohort transitions, conservation and uncertainty.",
+    "needs": [
+      "W11",
+      "W05"
+    ],
+    "phase": "extension",
+    "issue": 28,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W25": {
+    "title": "Calibrate water and power estimates",
+    "check": "Keep storage geometry separate from available flow. Check predictions against controlled observations.",
+    "needs": [
+      "W12",
+      "W22",
+      "W24"
+    ],
+    "phase": "extension",
+    "issue": 29,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W26": {
+    "title": "Compare construction sequences",
+    "check": "Show prerequisites, resource limits and the effect of disruptions on each sequence.",
+    "needs": [
+      "W15",
+      "W22",
+      "W24"
+    ],
+    "phase": "extension",
+    "issue": 30,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W27": {
+    "title": "Measure uncertainty in suggested changes",
+    "check": "Compare bounded search with known optima and test the sensitivity of the preferred action to correlated inputs.",
+    "needs": [
+      "W15",
+      "W24"
+    ],
+    "phase": "extension",
+    "issue": 31,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W28": {
+    "title": "Evaluate an optional read-only MCP interface",
+    "check": "Restrict operations to approved reads. Check authorization and cost limits with no administrative access.",
+    "needs": [
+      "W08",
+      "W17"
+    ],
+    "phase": "extension",
+    "issue": 32,
+    "phaseTitle": "05  Explore further models"
+  },
+  "W29": {
+    "title": "Report compatibility for extensions",
+    "check": "Read declarative definitions without running code. Propagate unsupported dependencies to each affected analysis.",
+    "needs": [
+      "W06",
+      "W13",
+      "W16"
+    ],
+    "phase": "extension",
+    "issue": 33,
+    "phaseTitle": "05  Explore further models"
+  }
+}
