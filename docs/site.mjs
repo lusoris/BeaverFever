@@ -1,12 +1,11 @@
-'use strict';
+import { moveLogs } from './transfer.mjs';
 
 const byId = id => document.getElementById(id);
 const slider = byId('move');
 
 function transfer() {
   const count = slider.valueAsNumber;
-  const upstream = 80 - count;
-  const downstream = 20 + count;
+  const { upstream, downstream } = moveLogs(count);
   byId('up').textContent = upstream;
   byId('down').textContent = downstream;
   byId('quantity').textContent = count;

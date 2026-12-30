@@ -161,7 +161,7 @@
   },
   "W16": {
     "title": "Complete a planning session",
-    "check": "From a saved settlement, investigate a constraint and compare a feasible change with doing nothing. Show unresolved assumptions.",
+    "check": "Compare two snapshots of the same settlement. Show what changed, identify missing evidence and trace a constraint. Compare a feasible change with doing nothing and list unresolved assumptions.",
     "needs": [
       "W14",
       "W15",
