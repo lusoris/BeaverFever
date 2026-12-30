@@ -1,0 +1,5 @@
+.workingdir/
+__pycache__/
+*.timber
+world.json
+*.sqlite*

@@ -1,0 +1,11 @@
+version = 1
+
+[[annotations]]
+path = ["README.md", "DESIGN.md", "LICENSE", ".gitignore", ".github/**", "tools/**", "Makefile", "docs/*.css", "docs/*.html", "docs/*.mjs", "docs/*.json", "docs/.nojekyll", "REUSE.toml"]
+SPDX-FileCopyrightText = "2026 Lusoris"
+SPDX-License-Identifier = "EUPL-1.2"
+
+[[annotations]]
+path = ["docs/art/**"]
+SPDX-FileCopyrightText = "2026 Lusoris"
+SPDX-License-Identifier = "LicenseRef-BeaverFever-Brand"

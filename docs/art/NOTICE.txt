@@ -1,0 +1,5 @@
+Copyright 2026 Lusoris. All rights reserved.
+
+The supplied BeaverFever marks, lettering, icons and motto reel in this
+directory are excluded from the EUPL grant covering the code and text.
+These are provisional project assets. No Timberborn artwork is included.
