@@ -2,6 +2,6 @@
 verify-all:
 	python3 -B tools/verify.py
 	node --check docs/site.mjs
-	node --test tools/transfer.test.mjs
+	node --test tests/transfer.test.mjs
 	git diff --check
 	git diff --cached --check

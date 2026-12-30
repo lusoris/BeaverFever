@@ -1,7 +1,7 @@
 version = 1
 
 [[annotations]]
-path = ["README.md", "DESIGN.md", "LICENSE", ".gitignore", ".github/**", "tools/**", "Makefile", "docs/*.css", "docs/*.html", "docs/*.mjs", "docs/*.json", "docs/.nojekyll", "REUSE.toml"]
+path = ["README.md", "DESIGN.md", "LICENSE", ".gitignore", ".github/**", "tools/**", "tests/**", "Makefile", "docs/*.css", "docs/*.html", "docs/*.mjs", "docs/*.json", "docs/.nojekyll", "REUSE.toml"]
 SPDX-FileCopyrightText = "2026 Lusoris"
 SPDX-License-Identifier = "EUPL-1.2"
 
@@ -9,3 +9,109 @@ SPDX-License-Identifier = "EUPL-1.2"
 path = ["docs/art/**"]
 SPDX-FileCopyrightText = "2026 Lusoris"
 SPDX-License-Identifier = "LicenseRef-BeaverFever-Brand"
+
+[[annotations]]
+path = [
+  ".agents/agents/repo-auditor.md",
+  ".agents/agents/repo-gatekeeper.md",
+  ".clang-tidy",
+  ".claude/agents/repo-auditor.md",
+  ".claude/agents/repo-gatekeeper.md",
+  ".claude/settings.json",
+  ".coderabbit.yaml",
+  ".codex/agents/repo-auditor.md",
+  ".codex/agents/repo-gatekeeper.md",
+  ".codex/hooks.json",
+  ".codex/rules.md",
+  ".config/agent/checkpoint.json",
+  ".config/agent/hooks/block_evasion.py",
+  ".config/archetypes/app-service.yaml",
+  ".config/archetypes/facets/agent-sandboxed.yaml",
+  ".config/archetypes/facets/security-high.yaml",
+  ".config/labels.yaml",
+  ".config/lefthook/engine.sh",
+  ".config/lefthook/python.sh",
+  ".config/lefthook/scripts/checkpoint.py",
+  ".config/lefthook/scripts/checkpoint_base.py",
+  ".config/lefthook/scripts/checkpoint_landed.py",
+  ".config/lefthook/scripts/checkpoint_policy.py",
+  ".config/lefthook/scripts/checkpoint_publication.py",
+  ".config/lefthook/scripts/checkpoint_tree.py",
+  ".config/lefthook/scripts/common.py",
+  ".config/lefthook/scripts/common_gitenv.py",
+  ".config/lefthook/scripts/common_process.py",
+  ".config/lefthook/scripts/common_session.py",
+  ".config/lefthook/scripts/common_tools.py",
+  ".config/praetor/engine.mk",
+  ".config/reuse/requirements.txt",
+  ".cursor/rules/hiss-invariants.mdc",
+  ".devcontainer/Dockerfile.praetor",
+  ".devcontainer/devcontainer.json",
+  ".devcontainer/praetor-source.000.b64",
+  ".devcontainer/praetor-source.001.b64",
+  ".devcontainer/praetor-source.002.b64",
+  ".devcontainer/praetor-source.003.b64",
+  ".devcontainer/praetor-source.004.b64",
+  ".devcontainer/praetor-source.005.b64",
+  ".devcontainer/praetor-source.006.b64",
+  ".devcontainer/praetor-source.007.b64",
+  ".devcontainer/praetor-source.008.b64",
+  ".dir-locals.el",
+  ".editorconfig",
+  ".fleet/run.json",
+  ".fleet/settings.json",
+  ".gemini/GEMINI.md",
+  ".gemini/agents/repo-auditor.md",
+  ".gemini/agents/repo-gatekeeper.md",
+  ".gemini/settings.json",
+  ".gitattributes",
+  ".helix/config.toml",
+  ".helix/languages.toml",
+  ".idea/inspectionProfiles/standards.xml",
+  ".idea/workspace.xml",
+  ".nvim.lua",
+  ".paperclip/harness.json",
+  ".paperclip/rules.md",
+  ".standards-baseline.json",
+  ".standards.lock",
+  ".standards.yaml",
+  ".vscode/extensions.json",
+  ".vscode/settings.json",
+  ".vscode/tasks.json",
+  ".windsurfrules",
+  ".zed/settings.json",
+  ".zed/tasks.json",
+  "AGENTS.md",
+  "AGENTS.readonly.md",
+  "CLAUDE.md",
+  "CONTRIBUTING.md",
+  "SECURITY.md",
+  "docs/adr/0000-template.md",
+  "docs/adr/README.md",
+  "lefthook.yml",
+  "lua/standards.lua",
+  "standards.sublime-project"
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Lusoris"
+SPDX-License-Identifier = "EUPL-1.2"
+
+[[annotations]]
+path = [
+  ".agents/skills/adhd-format/**",
+  ".agents/skills/social-text/**",
+  ".claude/skills/adhd-format/**",
+  ".claude/skills/social-text/**"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Ayoub Ghriss"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+  ".agents/skills/caveman/**",
+  ".claude/skills/caveman/**"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Julius Brussee"
+SPDX-License-Identifier = "MIT"
