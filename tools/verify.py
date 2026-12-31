@@ -39,6 +39,9 @@ class Links(HTMLParser):
         if tag == 'link' and fields.get('rel') == 'canonical':
             self.record('canonical', fields.get('href'))
         if tag == 'meta':
+            for attr, value in attrs:
+                if attr in ('name', 'property') and not (value or '').strip():
+                    raise ValueError(f'Empty meta attribute: {attr}')
             key = fields.get('property') or fields.get('name', '')
             if key.startswith(('og:', 'twitter:')):
                 self.record(key, fields.get('content'))
