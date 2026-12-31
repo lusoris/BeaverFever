@@ -32,8 +32,16 @@ class Links(HTMLParser):
         super().__init__()
         self.ids = set()
         self.refs = []
+        self.preview = {}
 
     def handle_starttag(self, tag, attrs):
+        fields = dict(attrs)
+        if tag == 'link' and fields.get('rel') == 'canonical':
+            self.record('canonical', fields.get('href'))
+        if tag == 'meta':
+            key = fields.get('property') or fields.get('name', '')
+            if key.startswith(('og:', 'twitter:')):
+                self.record(key, fields.get('content'))
         for name, value in attrs:
             if name == 'id':
                 if value in self.ids:
@@ -42,7 +50,24 @@ class Links(HTMLParser):
             if name in ('href', 'src'):
                 self.refs.append(urlsplit(value))
 
+    def record(self, key, value):
+        if key in self.preview or not value or not value.strip():
+            raise ValueError(f'Duplicate or empty preview field: {key}')
+        self.preview[key] = value
+
     def verify(self):
+        home = 'https://lusoris.github.io/BeaverFever/'
+        image = 'art/preview.png'
+        expected = {'canonical': home, 'og:url': home, 'og:image': home + image,
+                    'og:type': 'website', 'twitter:card': 'summary_large_image'}
+        for key, value in expected.items():
+            if self.preview.get(key) != value:
+                raise ValueError(f'Unexpected preview field: {key}')
+        for key in ('og:title', 'og:description', 'og:image:alt'):
+            if key not in self.preview:
+                raise ValueError(f'Missing preview field: {key}')
+        if not (Path('docs') / image).is_file():
+            raise ValueError(f'Missing preview file: {image}')
         for ref in self.refs:
             if ref.scheme == 'https':
                 continue
