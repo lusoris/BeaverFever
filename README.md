@@ -29,3 +29,25 @@ The example uses invented numbers. There is no save importer or installable rele
 The name pairs *beaver* with the fever to build one more dam. Say it **BEE-ver FEE-ver**. [Watch the short motto reel](docs/art/BeaverFever_Motto_Reel_Compact.gif).
 
 Unofficial fan project, independent of Mechanistry. Original code and documentation use [EUPL-1.2](LICENSE). The [brand assets](docs/art/NOTICE.txt) are reserved.
+
+<!-- praetor:readme-governance:start -->
+[![HISS Adopted][praetor-hiss-badge]][praetor-hiss-agents]
+
+Praetor manages this repository's declared governance policy. This managed
+block records adoption state; it is not a verification certificate.
+
+**Verification**: `make verify-all` runs the repository's configured
+verification cascade.
+
+**HISS Audit**: `praetorctl audit` enforces policy, generated-surface
+integrity, and the debt ratchet.
+
+**Context Sync**: `praetorctl compile-context --verify` verifies every
+generated agent context against `AGENTS.md`.
+
+**Debt Baseline**: `.standards-baseline.json` anchors the debt ratchet at
+0 recorded infractions; audit forbids growth.
+
+[praetor-hiss-badge]: https://img.shields.io/badge/Standards-HISS%20Adopted-blue
+[praetor-hiss-agents]: https://github.com/lusoris/BeaverFever/blob/HEAD/AGENTS.md
+<!-- praetor:readme-governance:end -->
